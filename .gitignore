@@ -1,0 +1,61 @@
+# ===========================
+# Dependencies
+# ===========================
+node_modules/
+back-end/node_modules/
+front-end/node_modules/
+
+# ===========================
+# Build Output
+# ===========================
+front-end/build/
+front-end/dist/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+back-end/.env
+front-end/.env
+
+# ===========================
+# Logs
+# ===========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ===========================
+# React / CRA specific
+# ===========================
+front-end/.cache/
+front-end/coverage/
+
+# ===========================
+# Package lock (optional — remove if you want to commit it)
+# ===========================
+# package-lock.json
+# yarn.lock
